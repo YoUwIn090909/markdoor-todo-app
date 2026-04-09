@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Todo App</h1>
+
+    <form id="task-form">
+      <input type="text" id="title" placeholder="タスクタイトル" required />
+      <textarea id="description" placeholder="詳細説明（任意）"></textarea>
+      <button type="submit">タスク追加</button>
+    </form>
+
+    <div class="filters">
+      <button data-status="">全て</button>
+      <button data-status="active">未完了</button>
+      <button data-status="completed">完了済み</button>
+    </div>
+
+    <p id="message"></p>
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
